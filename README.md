@@ -39,6 +39,8 @@ Slash commands for Claude Code (`/<name>`) and Cursor (`/<name>`).
 | `worktree-task` | Isolates an interactive session in its own git worktree/branch for parallel terminals |
 | `doc-review` | Verifies docs, runbooks, and code comments against current code; reports staleness with evidence before changing anything |
 | `todo` | Drafts work-item docs (Motivation / Task / Notes / AC) and tracks their state; maps onto JIRA, GitHub Issues, or plain files |
+| `session-wrapup` | Decides between /clear, /compact or continuing; secures unpushed or unposted work first, writes a hand-off prompt on request, and cleans up local state the session created or that is verifiably redundant, leaving other work alone |
+| `vestigial-review` | Finds mechanisms whose original reason no longer holds after later design changes; reports with evidence, then applies chosen removals one commit each, including down stacked PRs |
 
 ### Rules (`rules/`)
 
@@ -58,7 +60,7 @@ Rules are written into a **managed block** in `CLAUDE.md` between `<!-- BEGIN ai
 
 ### Memories (`memories/`)
 
-Generic facts that should travel across machines. Empty by default — add `.md` files here with standard frontmatter (see [Adding a memory](#adding-a-memory)).
+Generic facts that should travel across machines. Ships a few general feedback memories; add your own `.md` files here with standard frontmatter (see [Adding a memory](#adding-a-memory)).
 
 On install: copied into Claude Code's memory directory and rendered into a `known-facts.mdc` rule for Cursor.
 

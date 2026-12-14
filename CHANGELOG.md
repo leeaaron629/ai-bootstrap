@@ -10,6 +10,12 @@ All notable changes to this project will follow [Keep a Changelog](https://keepa
 - `skills/worktree-task` — isolate an interactive session in its own git worktree/branch to run several terminals against one repo without collisions
 - `skills/doc-review` — verify docs, runbooks, READMEs, and code comments against current code and each other, reporting staleness with evidence before editing
 - `skills/todo` — draft one or many work-item documents and update their state (TODO → DONE) with a timestamped change log, as portable markdown that maps onto JIRA, GitHub Issues, or any tracker
+- `skills/session-wrapup` — decide between /clear, /compact or continuing, secure unpushed/unposted work first, optionally write a next-session prompt, and clean up local state the session created or that is verifiably redundant, leaving other work alone
+- `skills/vestigial-review` — review a PR or branch for mechanisms whose original premise no longer holds, report with evidence, then apply the chosen removals one commit each and propagate them down stacked PRs
+- `memories/` — three feedback memories: `say-not-seen-vs-failed`, `handoff-who-does-what`, `exact-arns-in-iam`
+- `rules/01-security.md` — recursive searches must exclude secret files; scope `git grep` to explicit file lists
+- `rules/02-pr-hygiene.md` — require evidence before claiming CI coverage; reported numbers must come from script output
+- `rules/06-collaboration.md` — zsh word-splitting note
 
 ### Fixed
 - Memory install no longer rewrites an existing `MEMORY.md` when the repo ships no memories (was clobbering hand-curated indexes)
@@ -20,6 +26,7 @@ All notable changes to this project will follow [Keep a Changelog](https://keepa
 ### Changed
 - `install.sh` routes all copy/symlink operations through the `copy_or_link` helper (removes a fragile `&& … || …` pattern)
 - `.gitignore` now ignores generated `.cursor/` output
+- `skills/eval-and-triage-issue` — summary table gains a **Fix** column describing each change in a short phrase
 
 ## [0.1.0] - 2026-07-19
 

@@ -33,6 +33,7 @@ The goal across all sessions is to get better at working together: smoother (ski
 - Do not re-derive context already established earlier in the conversation.
 - Avoid redundant tool calls: if a previous result already answers the question, use it.
 - When multiple independent operations are needed, run them in parallel.
+- If the shell is zsh: an unquoted `$var` does not word-split, and a bare `=word` token (e.g. `====`) is a command lookup. For bash-style scripts, use arrays, `read -r a b <<< "$p"`, or run them under `bash -c` / a `bash <<'EOF'` heredoc, and quote separators.
 
 ### Priority Order
 

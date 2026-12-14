@@ -90,8 +90,10 @@ For each issue, output:
 
 End with a summary table ordered by recommendation (Fix now first):
 
-| Issue | Severity | Cost | Recommendation |
-|---|---|---|---|
+| Issue | Severity | Cost | Recommendation | Fix |
+|---|---|---|---|---|
+
+The **Fix** column is a short phrase (under ~12 words) saying what the change would be, so the table can be acted on without scrolling back to the detail: e.g. "Use `<=` in the page-boundary check", "Add LRU eviction to the token cache". For Won't fix, say what is not being done ("Leave log timestamps in local time"); for Needs discussion, name the open question ("Measure key cardinality first").
 
 ### 5. Offer to act
 

@@ -8,6 +8,8 @@ cursor-always-apply: true
 
 - **Never read `.env` files or any file matching `.env.*` or `*.env`.** These files contain live secrets. If a task seems to require reading one, stop and ask the user to provide only the specific value needed via chat — never read the whole file.
 - Do not read files named `*.pem`, `*.key`, `*.p12`, `*.pfx`, `id_rsa`, `id_ed25519`, or any file in a `secrets/` or `credentials/` directory.
+- **Recursive searches must exclude secret files.** A search that prints a matching line has read that line. `grep -r`, `rg`, `find … -exec grep`, and similar sweeps must exclude `*.env`, `.env*`, `*.pem`, `*.key`, `*.p12`, `*.pfx`, and `secrets/` / `credentials/` directories — e.g. `grep -r --exclude='*.env' --exclude='.env*' --exclude-dir=secrets --exclude-dir=credentials …` or `rg -g '!*.env' -g '!.env*' -g '!secrets/' -g '!credentials/' …`. When delegating to a subagent, repeat this in its prompt.
+- **For `git grep`, scope the search to an explicit file list instead of exclusion pathspecs** — e.g. the PR's changed files from `git diff --name-only <base>...HEAD`. Exclusion pathspecs such as `':!**/secrets/**'` are easy to get wrong, and secret-guard hooks may block them because they contain `/secrets/`. If a hook blocks a search, narrow its scope rather than rewording the command to get past the hook.
 - If you accidentally read a file containing secrets, immediately warn the user that the secrets were exposed and that they should rotate them.
 
 ## Security Anti-Patterns

@@ -16,6 +16,7 @@ All notable changes to this project will follow [Keep a Changelog](https://keepa
 - `rules/01-security.md` — recursive searches must exclude secret files; scope `git grep` to explicit file lists
 - `rules/02-pr-hygiene.md` — require evidence before claiming CI coverage; reported numbers must come from script output
 - `rules/06-collaboration.md` — zsh word-splitting note
+- `rules/05-testing.md` — prove regression tests catch bugs by planting a deliberate one
 
 ### Fixed
 - Memory install no longer rewrites an existing `MEMORY.md` when the repo ships no memories (was clobbering hand-curated indexes)

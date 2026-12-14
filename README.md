@@ -53,7 +53,7 @@ Global coding standards installed into `~/.claude/CLAUDE.md` (Claude Code) or `.
 | `02-pr-hygiene.md` | PR review, stale refs, feedback replies |
 | `03-git.md` | Conventional Commits, branching strategy, release tags |
 | `04-coding.md` | 16 functional-style coding rules |
-| `05-testing.md` | Test pyramid, mocking, AAA, independence, naming |
+| `05-testing.md` | Test pyramid, mocking, AAA, independence, naming, proving tests catch bugs |
 | `06-collaboration.md` | Struggle communication, end-of-session review, efficiency defaults |
 
 Rules are written into a **managed block** in `CLAUDE.md` between `<!-- BEGIN ai-config -->` / `<!-- END ai-config -->` markers. Content outside the markers is never touched.

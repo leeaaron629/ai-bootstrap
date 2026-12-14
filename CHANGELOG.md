@@ -18,6 +18,7 @@ All notable changes to this project will follow [Keep a Changelog](https://keepa
 - `rules/06-collaboration.md` — zsh word-splitting note
 - `rules/05-testing.md` — prove regression tests catch bugs by planting a deliberate one
 - `rules/06-collaboration.md` — memory hygiene rules; project status belongs in the repo, not memory
+- `rules/06-collaboration.md` — zsh glob-quoting and `${VAR}:` brace notes
 
 ### Fixed
 - Memory install no longer rewrites an existing `MEMORY.md` when the repo ships no memories (was clobbering hand-curated indexes)

@@ -44,6 +44,7 @@ Apply these before creating or updating any memory:
 - Avoid redundant tool calls: if a previous result already answers the question, use it.
 - When multiple independent operations are needed, run them in parallel.
 - If the shell is zsh: an unquoted `$var` does not word-split, and a bare `=word` token (e.g. `====`) is a command lookup. For bash-style scripts, use arrays, `read -r a b <<< "$p"`, or run them under `bash -c` / a `bash <<'EOF'` heredoc, and quote separators.
+- If the shell is zsh: quote globs in arguments (`--include='*.jsx'`, not `--include=*.jsx` — unmatched globs error with "no matches found"), and never start a word with `=` (`echo =====` is parsed as a command lookup). Use `echo "---"` for output separators. Brace a variable followed by a colon (`"${REF}:path"`, not `"$REF:path"`): zsh reads `:a`, `:h`, `:t`, `:r`, `:e` after a bare `$VAR` as path modifiers, so `$R:aws/x` silently becomes an absolute path.
 
 ### Priority Order
 

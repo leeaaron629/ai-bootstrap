@@ -25,6 +25,16 @@ The goal across all sessions is to get better at working together: smoother (ski
   - **Tool install** → suggest a CLI or package the user can install to replace multiple steps
   - **Permission** → suggest adding a command to the allowlist in settings.json to skip future prompts
   - **Nothing** → if the friction was one-off and unlikely to recur, say so explicitly
+  - **Project status** → update the repo's todo/tracking doc (not memory) when the item is "where a task stands"
+
+### Memory Hygiene
+
+Apply these before creating or updating any memory:
+
+- **Lasting lessons only.** Test: *would this still be true and useful in 3 months?* Good: preferences, lessons learned, non-obvious tool behavior. Not memory: task status, blockers, open PRs, machine state ("waiting on X", "PR #N is open", "this Mac has no cert").
+- **Project status lives in the repo**: its todo/tracking doc, PR description, or issue. It's visible to collaborators, gets checked off when done, and is versioned. If no such doc exists, propose one rather than writing a memory.
+- **Temporary memory needs an end condition.** If something time-bound truly must be a memory, use absolute dates and a `Delete when …` line. Delete it as soon as the condition is met.
+- **Prune on request.** When the user says "review my memories", check each one against the current code/state; delete stale ones, tighten bloated ones, and fix dangling `[[links]]`.
 
 ### Efficiency Defaults
 

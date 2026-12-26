@@ -100,6 +100,10 @@ test_registration_fails_when_email_already_exists()
 test_order_total_includes_tax_for_us_customers()
 ```
 
+### Prove Tests Catch Bugs
+
+When adding tests meant to guard against regressions, verify the key ones give real signal: plant a deliberate bug in the code under test (an off-by-one, a removed guard, a wrong constant), confirm the test fails, then restore the original. Report which mutations were caught. A test that still passes against broken code is noise, not coverage.
+
 ### Coverage Philosophy
 
 Coverage is a byproduct, not a goal. Don't chase a percentage — chase confidence. 80% meaningful coverage beats 100% trivial coverage. A test that only asserts no exception was raised is not a useful test.

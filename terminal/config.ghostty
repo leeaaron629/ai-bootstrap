@@ -1,0 +1,26 @@
+# Font
+font-family = "JetBrainsMono Nerd Font"
+font-size = 14
+
+# Theme
+theme = Catppuccin Mocha
+
+# Window & macOS feel
+window-padding-x = 12
+window-padding-y = 12
+macos-titlebar-style = tabs
+macos-option-as-alt = true
+
+background-opacity = 0.75
+background-blur-radius = 20
+
+# Quick terminal and quality of life
+keybind = global:ctrl+grave_accent=toggle_quick_terminal
+copy-on-select = clipboard
+mouse-hide-while-typing = true
+window-padding-balance = true
+window-save-state = always
+
+# Block cursor, including at the shell prompt
+cursor-style = block
+shell-integration-features = no-cursor

@@ -1,0 +1,25 @@
+# Homebrew (Apple Silicon)
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+# Completion system, then fzf, then fzf-tab (order matters)
+autoload -Uz compinit && compinit
+source <(fzf --zsh)
+source "$(brew --prefix fzf-tab)/share/fzf-tab/fzf-tab.zsh"
+
+# Zsh plugins
+source "$(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh"
+
+# Modern ls aliases
+alias ls='eza --icons --group-directories-first'
+alias ll='eza -la --icons --git --group-directories-first'
+
+# Starship prompt
+eval "$(starship init zsh)"
+
+eval "$(zoxide init zsh)"
+
+# Per-directory environments
+eval "$(direnv hook zsh)"
+
+# Keep last
+source "$(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"

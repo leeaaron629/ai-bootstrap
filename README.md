@@ -58,6 +58,10 @@ Global coding standards installed into `~/.claude/CLAUDE.md` (Claude Code) or `.
 
 Rules are written into a **managed block** in `CLAUDE.md` between `<!-- BEGIN ai-config -->` / `<!-- END ai-config -->` markers. Content outside the markers is never touched.
 
+### Terminal setup (`terminal/`)
+
+Ghostty, Starship and zsh config for macOS. Installed by hand; see [terminal/README.md](terminal/README.md).
+
 ### Memories (`memories/`)
 
 Generic facts that should travel across machines. Ships a few general feedback memories; add your own `.md` files here with standard frontmatter (see [Adding a memory](#adding-a-memory)).

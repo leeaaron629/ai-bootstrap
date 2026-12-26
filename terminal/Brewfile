@@ -1,0 +1,13 @@
+cask "ghostty"
+cask "font-jetbrains-mono-nerd-font"
+
+brew "starship"
+brew "eza"
+brew "fzf"
+brew "fzf-tab"
+brew "zoxide"
+brew "direnv"
+brew "git-delta"
+brew "zsh-autosuggestions"
+brew "zsh-syntax-highlighting"
+brew "uv"
